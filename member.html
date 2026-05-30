@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Member - Camping Product Sales</title>
+  <link rel="stylesheet" href="member.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+</head>
+<body>
+
+ 
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="navbar">
+
+            <div class="logo">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=300&auto=format&fit=crop">
+                <h2>Camping Product Sales</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="about us.html">About us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="member.html">Member</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <!-- <a href="login.html" class="login-btn">Login</a>
+
+                <a href="login.html" class="register-btn">Register</a> -->
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search">
+                </div>
+
+                 <a href="atc.html"> <div class="cart-icon-wrapper" style="position: relative;">
+    <i class="fa-solid fa-cart-shopping icon"></i>
+    <span class="cart-count" 
+          style="position: absolute; top: -10px; right: -10px; 
+                 background: red; color: white; font-size: 12px; 
+                 width: 18px; height: 18px; border-radius: 50%; 
+                 display: flex; align-items: center; justify-content: center;">
+        0
+    </span>
+</div>
+</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+  <section class="member-hero">
+    <h1>Join Our Camping Club</h1>
+    <p>Become a member and enjoy special discounts, early product access, and outdoor tips.</p>
+  </section>
+
+  <section class="member-section">
+    <div class="member-card">
+      <h2>Standard Member</h2>
+      <p class="price">$10 / month</p>
+      <ul>
+        <li>5% discount on camping products</li>
+        <li>Monthly camping tips</li>
+        <li>Basic customer support</li>
+      </ul>
+      <button onclick="joinMember('Standard Member')">Join Now</button>
+    </div>
+
+    <div class="member-card popular">
+      <h2>Premium Member</h2>
+      <p class="price">$25 / month</p>
+      <ul>
+        <li>15% discount on all products</li>
+        <li>Early access to new camping gear</li>
+        <li>Free delivery on selected items</li>
+        <li>Priority customer support</li>
+      </ul>
+      <button onclick="joinMember('Premium Member')">Join Now</button>
+    </div>
+
+    <div class="member-card">
+      <h2>Adventure Member</h2>
+      <p class="price">$40 / month</p>
+      <ul>
+        <li>25% discount on camping gear</li>
+        <li>Exclusive adventure deals</li>
+        <li>Free camping guide resources</li>
+        <li>VIP product recommendations</li>
+      </ul>
+      <button onclick="joinMember('Adventure Member')">Join Now</button>
+    </div>
+  </section>
+
+  <section class="signup-box">
+    <h2>Create Your Member Account</h2>
+    <form id="memberForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="password" id="password" placeholder="Create Password" required>
+      <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+   <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-box">
+                <h3>Camping Products Sales</h3>
+                <p>
+                    Your trusted online camping equipment store
+                    with premium outdoor products and accessories.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <p>Home</p>
+                <p>Products</p>
+                <p>Categories</p>
+                <p>Contact</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>Email: cps@gmail.com</p>
+                <p>Phone: +95 987654321</p>
+                <p>Yangon, Myanmar</p>
+
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+            </div>
+
+        </div>
+
+   <br>
+        &copy; 2026 Camping Products Sales. All rights reserved.
+    </footer>
+
+  <script src="member.js"></script>
+  <script src="atc.js"></script>
+</body>
+</html>
