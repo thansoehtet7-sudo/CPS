@@ -273,7 +273,7 @@ footer {
             text-align: center;
         }
 
-@media (max-width: 900px) {
+/* @media (max-width: 900px) {
   .member-section {
     grid-template-columns: 1fr;
   }
@@ -285,8 +285,8 @@ footer {
 
   nav a {
     margin: 8px;
-  }
-}@media(max-width:900px) {
+  } */
+@media(max-width:900px) {
 
     .navbar {
         flex-direction: column;
@@ -310,3 +310,28 @@ footer {
     }
 
 }
+
+/* @media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        height:auto;
+        padding:20px 0;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .review-hero h1{
+        font-size:42px;
+    }
+
+    .form-section{
+        padding:35px;
+    }
+
+} */
+
