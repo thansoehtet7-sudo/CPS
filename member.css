@@ -286,4 +286,27 @@ footer {
   nav a {
     margin: 8px;
   }
+}@media(max-width:900px) {
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        width: 100%;
+        font-size: 45px;
+    }
+
+    .hero-content p {
+        width: 100%;
+    }
+
 }
